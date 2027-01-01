@@ -2781,6 +2781,11 @@ body {
     color: #16a34a;
 }
 
+.launcher-icon.is-homecare {
+    background: #fff7ed;
+    color: #ea580c;
+}
+
 .launcher-icon.is-sns {
     background: #faf5ff;
     color: #9333ea;
